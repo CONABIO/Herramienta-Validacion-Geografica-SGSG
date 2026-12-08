@@ -1,0 +1,39 @@
+# This file contains metadata for your plugin. Since 
+# version 2.0 of QGIS this is the proper way to supply 
+# information about a plugin. The old method of 
+# embedding metadata in __init__.py will 
+# is no longer supported since version 2.0.
+
+# This file should be included when you package your plugin.# Mandatory items:
+
+[general]
+name=Plugins CONABIO
+qgisMinimumVersion=3.0
+description=Validación Geográfica
+version=0.1
+author = SUBCOORDINACIÓN DE SISTEMAS DE INFORMACIÓN GEOGRÁFICA (CONABIO)
+email=rdiaz@conabio.gob.mx
+
+about=El plugin fué desarrollado como complemento de la validación de registros del Sistema Nacional de Información (SNIB) de la CONABIO.
+
+#tracker=http://bugs
+#repository=http://repo
+# End of mandatory metadata
+
+# Recommended items:
+
+# Uncomment the following line and add your changelog:
+# changelog=
+
+# Tags are comma separated with spaces allowed
+tags=CONABIO, validación , acervo
+
+homepage=https://www.gob.mx/conabio
+category=Plugins
+icon=icon.png
+# experimental flag
+experimental=False
+
+# deprecated flag (applies to the whole plugin, not just a single version)
+deprecated=False
+

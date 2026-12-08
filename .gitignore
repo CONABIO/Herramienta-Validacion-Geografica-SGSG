@@ -1,0 +1,8 @@
+# Bases de datos SQLite
+*.sqlite
+*.sqlite3
+*.db
+
+# Archivos temporales SQLite
+*.sqlite-shm
+*.sqlite-wal
