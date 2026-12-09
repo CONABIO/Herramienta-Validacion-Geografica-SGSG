@@ -23,3 +23,17 @@ Thumbs.db
 # Archivos temporales SQLite
 *.sqlite-shm
 *.sqlite-wal
+
+# Docker
+.env
+.env.*
+!.env.example
+
+# Docker local data
+docker/data/
+docker/volumes/
+
+# Temporary files
+*.log
+*.pid
+
